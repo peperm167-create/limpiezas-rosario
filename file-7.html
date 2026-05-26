@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Limpiezas Rosario | Limpieza profesional desde 1998</title>
+  <meta name="description" content="Empresa familiar de limpieza profesional en Madrid y alrededores. Limpieza de hogares, comunidades, oficinas, obras, urgentes y desinfección. Presupuesto por WhatsApp." />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Limpiezas Rosario | Limpieza profesional desde 1998">
+  <meta property="og:description" content="Empresa familiar de limpieza en Madrid Sur. Hogares, comunidades, oficinas y locales. Pide presupuesto por WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="[tu-dominio.netlify.app](https://tu-dominio.netlify.app/)">
+  <meta property="og:image" content="/img/hero-ventanas.jpg">
+
+  <!-- Tipografía -->
+  <link rel="preconnect" href="[fonts.gstatic.com](https://fonts.gstatic.com)" crossorigin>
+  <link href="[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap)" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg:#f6f7f8; --paper:#ffffff; --ink:#28333a; --muted:#5a6670; --line:#e7ecef;
+      --prime:#1f3e4a; --prime-10:#1f3e4a1a; --sage:#7aa39a; --beige:#efe9df;
+      --shadow-sm:0 4px 16px rgba(0,0,0,.06); --shadow:0 14px 40px rgba(0,0,0,.12);
+      --radius:18px; --radius-lg:26px; --max:1200px;
+    }
+    *{box-sizing:border-box} html,body{margin:0;padding:0}
+    body{font-family:"Manrope",system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial,sans-serif;
+      background:radial-gradient(1200px 380px at 20% -5%, #eef3f6 0%, transparent 60%),
+                 radial-gradient(900px 300px at 85% 0%, #efe9df 0%, transparent 62%),
+                 linear-gradient(#f9fafb, #f5f7f9);
+      color:var(--ink); line-height:1.65; -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale; letter-spacing:.2px}
+    img{max-width:100%;display:block} a{color:var(--prime);text-decoration:none}
+    .container{max-width:var(--max);margin:0 auto;padding:0 28px}
+
+    .topbar{background:linear-gradient(90deg,#f4efe6 0%,#eef3f6 100%);border-bottom:1px solid var(--line);color:#40515a;font-size:.95rem}
+    .topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 0}
+    .pill{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);padding:7px 12px;border-radius:999px;font-weight:800;color:var(--prime);box-shadow:var(--shadow-sm)}
+
+    header.nav{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+    .nav-inner{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:16px}
+    .brand{display:flex;align-items:center;gap:14px}
+    .brand img{height:44px;width:44px;border-radius:10px;box-shadow:var(--shadow-sm);object-fit:cover;background:#000}
+    .brand .name{font-weight:800;font-size:1.25rem;color:var(--prime);letter-spacing:.3px}
+    .brand .tag{display:block;font-size:.9rem;color:var(--muted);margin-top:2px}
+    nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0}
+    nav a{padding:10px 12px;border-radius:12px;font-weight:800;color:#2a3a43}
+    nav a:hover{background:var(--prime-10)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:800;padding:13px 20px;border-radius:14px;border:1px solid transparent;cursor:pointer;transition:.18s ease;box-shadow:var(--shadow-sm)}
+    .btn-primary{background:var(--prime);color:#fff}.btn-primary:hover{transform:translateY(-1px)}
+    .btn-ghost{background:#fff;border-color:var(--line);color:var(--prime)} .btn-ghost:hover{background:var(--prime-10)}
+    .btn-accent{background:var(--sage);color:#fff;border-color:#6a928a}.btn-wide{min-width:230px}
+    .burger{display:none;background:#fff;border:1px solid var(--line);padding:10px;border-radius:12px}
+    .burger span{display:block;width:22px;height:2px;background:var(--prime);margin:4px 0;border-radius:2px}
+    @media (max-width:980px){nav{display:none}.burger{display:inline-flex;flex-direction:column}
+      .nav-open nav{display:block;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line)}
+      .nav-open nav ul{flex-direction:column;padding:10px}}
+
+    /* HERO con imagen local */
+    .hero{position:relative;min-height:72vh;display:grid;place-items:center;overflow:hidden;border-bottom:1px solid var(--line)}
+    .hero::before{content:"";position:absolute;inset:0;background:url('/img/hero-ventanas.jpg') center/cover no-repeat;transform:scale(1.02)}
+    .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,24,32,.35),rgba(10,24,32,.45))}
+    .hero-content{position:relative;z-index:2;color:#fff;text-align:left;width:100%}
+    .hero-panel{max-width:var(--max);margin:0 auto;padding:0 28px 44px 28px;display:grid;grid-template-columns:1.05fr .95fr;gap:26px;align-items:end}
+    .hero-copy{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.25);backdrop-filter:blur(6px);padding:26px;border-radius:22px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+    .hero h1{margin:0 0 10px 0;font-size:2.6rem;line-height:1.15}
+    .hero p.lead{margin:0 0 10px 0;font-size:1.12rem;opacity:.95}
+    .hero p.sub{margin:6px 0 14px 0;opacity:.9}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+    .trust{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+    .chip{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);padding:8px 12px;border-radius:999px;color:#fff;font-weight:800}
+    .hero-side{display:flex;align-items:end;justify-content:flex-end}
+    .hero-badge{background:rgba(255,255,255,.92);color:#233844;font-weight:800;border:1px solid var(--line);padding:10px 14px;border-radius:12px;box-shadow:var(--shadow-sm)}
+    @media (max-width:980px){.hero-panel{grid-template-columns:1fr;padding-bottom:28px}.hero h1{font-size:2.1rem}.hero-side{justify-content:flex-start;margin-top:10px}}
+
+    section{padding:64px 0}
+    .section-head{margin-bottom:26px;max-width:900px}
+    .section-head h2{margin:0 0 6px 0;color:var(--prime);font-size:1.8rem}
+    .section-head p{margin:0;color:var(--muted)}
+    .grid{display:grid;gap:18px}
+    .grid-3{grid-template-columns:repeat(3,1fr)}
+    .grid-2{grid-template-columns:repeat(2,1fr)}
+    @media (max-width:900px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+    @media (max-width:560px){.grid-3,.grid-2{grid-template-columns:1fr}}
+    .card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow-sm);transition:transform .18s ease, box-shadow .18s ease}
+    .card:hover{transform:translateY(-3px)}
+    .card h3{margin:6px 0 6px 0;color:#213742;font-size:1.12rem}
+    .card p{margin:0;color:#5b6770}
+    .alt{background:linear-gradient(180deg,#ffffff 0%, #f7f8fa 100%);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .special{background:linear-gradient(180deg,#f7faf9 0%, #eef3f6 100%)}
+    .panel{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:stretch}
+    .panel .visual{border-radius:var(--radius-lg);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+    .panel .visual img{width:100%;height:100%;min-height:380px;object-fit:cover}
+    .panel .content{display:flex;flex-direction:column;gap:12px}
+    @media (max-width:980px){.panel{grid-template-columns:1fr}.panel .visual img{min-height:260px}}
+
+    .about{background:linear-gradient(180deg,#ffffff 0%, #fafbfc 100%)}
+    .about .wrap{display:grid;grid-template-columns:1fr .95fr;gap:22px;align-items:center}
+    .about .photo{border-radius:var(--radius-lg);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+    .about .photo img{width:100%;height:430px;object-fit:cover}
+    .stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+    .stat{background:#fff;border:1px solid var(--line);padding:10px 14px;border-radius:12px;font-weight:800;color:#2d3b43}
+    @media (max-width:980px){.about .wrap{grid-template-columns:1fr}.about .photo img{height:300px}}
+
+    .faq .item{border:1px solid var(--line);border-radius:16px;background:#fff;box-shadow:var(--shadow-sm);overflow:hidden}
+    .faq .q{width:100%;text-align:left;background:#fff;border:0;padding:16px 18px;cursor:pointer;display:flex;align-items:center;justify-content:space-between;font-weight:800;color:#233a44}
+    .faq .a{padding:0 18px 16px 18px;color:#59646d;display:none}
+    .faq .item.open .a{display:block}
+    .faq .item.open .q{background:linear-gradient(180deg,#ffffff 0%, #f5f7f9 100%)}
+
+    .contact{background:radial-gradient(900px 300px at 18% 0%, #e9f1ee 0%, transparent 60%),radial-gradient(900px 300px at 80% 18%, #efe9df 0%, transparent 60%),linear-gradient(180deg,#f9fafb 0%, #ffffff 100%)}
+    .cta-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius-lg);box-shadow:var(--shadow);padding:22px;display:grid;grid-template-columns:1.1fr .9fr;gap:20px}
+    .form{display:grid;grid-template-columns:1fr 1fr;gap:12px}.form .full{grid-column:1/-1}
+    label{font-size:.93rem;color:#3a4850;font-weight:800;margin-bottom:6px;display:block}
+    input,select,textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);outline:none;transition:border-color .18s ease, box-shadow .18s ease;font-family:inherit}
+    input:focus,select:focus,textarea:focus{border-color:#b4c6cb;box-shadow:0 0 0 4px var(--prime-10)}
+    textarea{min-height:120px;resize:vertical}
+    .note{font-size:.92rem;color:#5a666e}
+    @media (max-width:980px){.cta-box{grid-template-columns:1fr}.form{grid-template-columns:1fr}}
+
+    footer{background:#0e222c;color:#e6f0f4;border-top:1px solid #0b1a22}
+    .footer-top{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:18px;padding:30px 0}
+    footer h4{margin:0 0 8px 0;color:#ffffff;font-size:1.06rem}
+    footer p,footer a{color:#c5d3da} footer a:hover{color:#fff}
+    .foot-list{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+    .footer-bottom{padding:16px 0;border-top:1px solid #173341;color:#a9c0c9;font-size:.95rem}
+    @media (max-width:900px){.footer-top{grid-template-columns:1fr}}
+
+    .center{display:flex;align-items:center;justify-content:center}
+    .mt-12{margin-top:12px}.mt-24{margin-top:24px}
+    html{scroll-behavior:smooth}
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="container wrap">
+      <div>Limpiezas Rosario | Desde 1998 | Presupuesto sin compromiso</div>
+      <a class="pill" href="[wa.me](https://wa.me/34695798007?text=Hola%2C%20quiero%20pedir%20presupuesto%20para%20un%20servicio%20de%20limpieza)">WhatsApp: +34 695 798 007</a>
+    </div>
+  </div>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <div class="brand">
+        <img src="/img/logo-lr.png" alt="Limpiezas Rosario, logotipo LR" onerror="this.src='/img/limpiezas-especiales.jpg'">
+        <div>
+          <span class="name">Limpiezas Rosario</span>
+          <span class="tag">Limpieza profesional desde 1998</span>
+        </div>
+      </div>
+
+      <button class="burger" aria-label="Abrir menú" aria-expanded="false" id="burger"><span></span><span></span><span></span></button>
+
+      <nav aria-label="Navegación principal">
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#clientes">Clientes</a></li>
+          <li><a href="#sobre">Sobre nosotros</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn-primary" href="[wa.me](https://wa.me/34695798007?text=Hola%2C%20quiero%20pedir%20presupuesto%20para%20un%20servicio%20de%20limpieza)">Pedir presupuesto</a>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- HERO -->
+    <section class="hero" id="inicio" aria-label="Hero principal">
+      <div class="hero-content">
+        <div class="hero-panel">
+          <div class="hero-copy">
+            <h1>Limpieza profesional para hogares, comunidades, oficinas y locales</h1>
+            <p class="lead">En Limpiezas Rosario llevamos desde 1998 ayudando a particulares, comunidades y empresas a mantener sus espacios limpios, cuidados y listos para usar.</p>
+            <p class="sub">Empresa familiar de limpieza con trato cercano, servicio serio y soluciones adaptadas a cada cliente.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary btn-wide" href="[wa.me](https://wa.me/34695798007?text=Hola%2C%20quiero%20pedir%20presupuesto%20para%20un%20servicio%20de%20limpieza)">Pedir presupuesto por WhatsApp</a>
+              <a class="btn btn-ghost" href="tel:+34695798007">Llamar ahora</a>
+            </div>
+            <div class="trust">
+              <span class="chip">Desde 1998</span><span class="chip">Empresa familiar</span>
+              <span class="chip">Presupuesto sin compromiso</span><span class="chip">Particulares y empresas</span>
+              <span class="chip">Madrid y alrededores</span>
+            </div>
+          </div>
+          <div class="hero-side"><div class="hero-badge">“Limpieza profesional con trato cercano desde 1998.”</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section id="servicios">
+      <div class="container">
+        <div class="section-head">
+          <h2>Servicios de limpieza profesionales para cada necesidad</h2>
+          <p>Adaptamos cada servicio al tipo de espacio, frecuencia y nivel de limpieza que necesitas.</p>
+        </div>
+
+        <div class="grid grid-3" role="list">
+          <article class="card" role="listitem">
+            <div style="overflow:hidden;border-radius:14px;margin:-6px -6px 12px -6px">
+              <img src="/img/desinfeccion-hogar.jpg" alt="Desinfección de hogares y limpieza profunda." style="width:100%;height:160px;object-fit:cover">
+            </div>
+            <h3>Desinfección de hogares</h3>
+            <p>Tratamientos de limpieza profunda y desinfección para viviendas y espacios cerrados.</p>
+          </article>
+
+          <article class="card" role="listitem">
+            <div style="overflow:hidden;border-radius:14px;margin:-6px -6px 12px -6px">
+              <img src="/img/limpieza-hogar.jpg" alt="Limpieza de hogar con guantes y paño." style="width:100%;height:160px;object-fit:cover">
+            </div>
+            <h3>Limpieza de hogar</h3>
+            <p>Mantenimiento y puesta a punto de viviendas particulares con atención al detalle.</p>
+          </article>
+
+          <article class="card" role="listitem">
+            <div style="overflow:hidden;border-radius:14px;margin:-6px -6px 12px -6px">
+              <img src="/img/mantenimiento-recurrente.jpg" alt="Mantenimiento recurrente de limpieza en hogares y comunidades." style="width:100%;height:160px;object-fit:cover">
+            </div>
+            <h3>Mantenimiento recurrente</h3>
+            <p>Planes semanales, quincenales o mensuales para hogares, comunidades y negocios.</p>
+          </article>
+
+          <article class="card" role="listitem">
+            <div style="overflow:hidden;border-radius:14px;margin:-6px -6px 12px -6px">
+              <img src="/img/limpiezas-especiales.jpg" alt="Limpiezas especiales: cristales en altura." style="width:100%;height:160px;object-fit:cover">
+            </div>
+            <h3>Limpiezas especiales</h3>
+            <p>Cristales en altura, situaciones complejas y necesidades específicas.</p>
+          </article>
+
+          <article class="card" role="listitem">
+            <div style="overflow:hidden;border-radius:14px;margin:-6px -6px 12px -6px">
+              <img src="/img/limpieza-obra.jpg" alt="Limpieza después de obra y reforma." style="width:100%;height:160px;object-fit:cover">
+            </div>
+            <h3>Limpieza después de obra</h3>
+            <p>Eliminación de polvo, restos de reforma y suciedad para dejar el espacio listo.</p>
+          </article>
+
+          <article class="card" role="listitem">
+            <div style="overflow:hidden;border-radius:14px;margin:-6px -6px 12px -6px">
+              <img src="/img/urgente-venta-alquiler.jpg" alt="Limpiezas urgentes y preparación para venta o alquiler." style="width:100%;height:160px;object-fit:cover">
+            </div>
+            <h3>Limpiezas urgentes y para venta/alquiler</h3>
+            <p>Dejamos la vivienda lista para fotos, visitas, entrega o entrada inmediata.</p>
+          </article>
+        </div>
+
+        <div class="center mt-24">
+          <a class="btn btn-accent btn-wide" href="[wa.me](https://wa.me/34695798007?text=Hola%2C%20quiero%20pedir%20presupuesto%20para%20un%20servicio%20de%20limpieza)">Solicitar presupuesto</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PARA QUIÉN -->
+    <section class="alt" id="clientes">
+      <div class="container">
+        <div class="section-head">
+          <h2>Soluciones de limpieza para particulares, comunidades y empresas</h2>
+          <p>Adaptamos el servicio al tipo de espacio, frecuencia y nivel de limpieza que necesitas.</p>
+        </div>
+        <div class="grid grid-3">
+          <article class="card"><h3>Particulares</h3><p>Ayuda para el hogar, puntual o recurrente.</p></article>
+          <article class="card"><h3>Familias</h3><p>Casa limpia y organizada sin cargar con todo.</p></article>
+          <article class="card"><h3>Personas mayores</h3><p>Servicio cercano y de confianza.</p></article>
+          <article class="card"><h3>Jóvenes y profesionales</h3><p>Ahorra tiempo con un servicio serio y eficaz.</p></article>
+          <article class="card"><h3>Comunidades de vecinos</h3><p>Portales, escaleras, ascensores, garajes y zonas comunes.</p></article>
+          <article class="card"><h3>Oficinas y negocios</h3><p>Espacios limpios que reflejan una imagen profesional.</p></article>
+          <article class="card"><h3>Propietarios</h3><p>Prepara tu vivienda para entregar, alquilar o vender.</p></article>
+          <article class="card"><h3>Inmobiliarias</h3><p>Pisos listos para fotografía, visitas y comercialización.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ESPECIALES DETALLE -->
+    <section class="special">
+      <div class="container">
+        <div class="section-head">
+          <h2>Limpiezas especiales para espacios que necesitan algo más</h2>
+          <p>Nos adaptamos a situaciones exigentes con un trato cercano y soluciones claras.</p>
+        </div>
+
+        <div class="panel">
+          <div class="visual" aria-label="Trabajos técnicos en cristales y altura">
+            <img src="/img/limpiezas-especiales.jpg" alt="Técnicos limpiando cristales en altura en edificio moderno.">
+          </div>
+          <div class="content">
+            <article class="card"><h3>Viviendas cerradas o heredadas</h3><p>Recuperamos espacios cerrados o con suciedad acumulada.</p></article>
+            <article class="card"><h3>Pisos antes de alquilar</h3><p>Puesta a punto para el próximo inquilino.</p></article>
+            <article class="card"><h3>Pisos después de inquilinos</h3><p>Entrega en buen estado o nueva publicación inmediata.</p></article>
+            <article class="card"><h3>Limpiezas urgentes</h3><p>Respuesta rápida para visitas, entregas o imprevistos.</p></article>
+            <article class="card"><h3>Eliminación de malos olores</h3><p>Neutralizamos humedad, tabaco, animales o espacios cerrados.</p></article>
+            <article class="card"><h3>Desinfección de espacios</h3><p>Limpiezas profundas para recuperar sensación de seguridad.</p></article>
+
+            <div class="mt-12">
+              <a class="btn btn-primary" href="[wa.me](https://wa.me/34695798007?text=Hola%2C%20necesito%20consultar%20una%20limpieza%20especial)">Consultar limpieza especial</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- POR QUÉ -->
+    <section>
+      <div class="container">
+        <div class="section-head">
+          <h2>Por qué confiar en Limpiezas Rosario</h2>
+          <p>La limpieza no es solo imagen: también es tranquilidad, comodidad y confianza.</p>
+        </div>
+        <div class="grid grid-3">
+          <article class="card"><h3>Experiencia desde 1998</h3><p>Años ayudando a hogares, comunidades y negocios.</p></article>
+          <article class="card"><h3>Empresa familiar</h3><p>Trato cercano, directo y humano.</p></article>
+          <article class="card"><h3>Servicio profesional</h3><p>Seriedad, puntualidad, discreción y detalle.</p></article>
+          <article class="card"><h3>Soluciones a medida</h3><p>Cada espacio es distinto; nos adaptamos a ti.</p></article>
+          <article class="card"><h3>Presupuesto claro</h3><p>Escuchamos y proponemos la opción que encaja.</p></article>
+          <article class="card"><h3>Contacto fácil</h3><p>WhatsApp, teléfono o correo con respuesta ágil.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="about" id="sobre">
+      <div class="container">
+        <div class="wrap">
+          <div class="photo" aria-label="Detalle profesional de limpieza">
+            <img src="/img/limpieza-hogar.jpg" alt="Detalle de limpieza cuidada en hogar.">
+          </div>
+          <div>
+            <div class="section-head" style="margin-bottom:10px"><h2>Una empresa familiar con años de experiencia</h2></div>
+            <p><strong>Limpiezas Rosario</strong> nace como una empresa familiar dedicada a ofrecer servicios de limpieza con seriedad, confianza y cercanía.</p>
+            <p>Desde 1998 trabajamos con particulares, comunidades, oficinas y propietarios. Nuestro objetivo: dejar cada espacio limpio, cuidado y listo para usar.</p>
+            <p>Sabemos que delegar la limpieza requiere confianza. Por eso apostamos por trato directo, responsabilidad y atención al detalle.</p>
+            <p>No solo limpiamos espacios: ayudamos a recuperar tiempo, tranquilidad y la seguridad de que tu hogar, oficina o comunidad está en buenas manos.</p>
+            <div class="stats">
+              <span class="stat">Más de 25 años de experiencia</span>
+              <span class="stat">Trato familiar</span>
+              <span class="stat">Hogares y empresas</span>
+              <span class="stat">Presupuesto sin compromiso</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="faq-title">Preguntas frecuentes</h2>
+          <p>Resolvemos dudas habituales sobre nuestros servicios de limpieza en Madrid y alrededores.</p>
+        </div>
+        <div class="grid grid-2">
+          <div class="item"><button class="q" aria-expanded="false">¿Trabajáis con particulares y empresas?<span aria-hidden="true">+</span></button><div class="a">Sí. Hogares, comunidades, oficinas, locales, propietarios e inmobiliarias.</div></div>
+          <div class="item"><button class="q" aria-expanded="false">¿Hacéis limpiezas puntuales?<span aria-hidden="true">+</span></button><div class="a">Sí. A fondo, después de obra, de mudanza o antes de alquilar o vender.</div></div>
+          <div class="item"><button class="q" aria-expanded="false">¿Ofrecéis mantenimiento recurrente?<span aria-hidden="true">+</span></button><div class="a">Sí. Semanal, quincenal, mensual o según tus necesidades.</div></div>
+          <div class="item"><button class="q" aria-expanded="false">¿Limpiáis comunidades?<span aria-hidden="true">+</span></button><div class="a">Sí. Portales, escaleras, ascensores, garajes y zonas comunes.</div></div>
+          <div class="item"><button class="q" aria-expanded="false">¿Después de obra?<span aria-hidden="true">+</span></button><div class="a">Sí. Eliminamos polvo y restos para dejar listo el espacio.</div></div>
+          <div class="item"><button class="q" aria-expanded="false">¿Desinfección o eliminación de olores?<span aria-hidden="true">+</span></button><div class="a">Sí. Servicios de desinfección y neutralización de olores.</div></div>
+          <div class="item"><button class="q" aria-expanded="false">¿Cómo pedir presupuesto?<span aria-hidden="true">+</span></button><div class="a">Por WhatsApp, teléfono o correo. Te respondemos con agilidad.</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="contact" id="contacto" aria-labelledby="contacto-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="contacto-title">¿Necesitas una limpieza profesional?</h2>
+          <p>Cuéntanos qué necesitas limpiar y te ayudaremos a encontrar la mejor solución. Madrid y alrededores: Leganés, Getafe, Alcorcón, Fuenlabrada y Móstoles.</p>
+        </div>
+
+        <div class="cta-box">
+          <div>
+            <p class="note"><strong>Para una respuesta más rápida, escríbenos directamente por WhatsApp.</strong></p>
+            <p><strong>Teléfono / WhatsApp:</strong> <a href="tel:+34695798007">+34 695 798 007</a></p>
+            <p><strong>Correo:</strong> <a href="mailto:info@limpiezasrosario.com">info@limpiezasrosario.com</a></p>
+            <p><strong>Zona:</strong> Madrid y alrededores</p>
+            <div class="hero-actions" style="margin-top:12px">
+              <a class="btn btn-primary" href="[wa.me](https://wa.me/34695798007?text=Hola%2C%20quiero%20pedir%20presupuesto%20para%20un%20servicio%20de%20limpieza)">Hablar por WhatsApp</a>
+              <a class="btn btn-ghost" href="tel:+34695798007">Llamar ahora</a>
+              <a class="btn btn-ghost" href="mailto:info@limpiezasrosario.com">Enviar email</a>
+            </div>
+          </div>
+
+          <div>
+            <form class="form" id="contactForm" onsubmit="return sendToWhatsApp(event)" aria-label="Formulario de contacto">
+              <div class="full"><label for="nombre">Nombre</label><input id="nombre" name="nombre" type="text" placeholder="Tu nombre" required></div>
+              <div><label for="telefono">Teléfono</label><input id="telefono" name="telefono" type="tel" placeholder="+34 ..."></div>
+              <div><label for="correo">Correo</label><input id="correo" name="correo" type="email" placeholder="tu@email.com"></div>
+              <div class="full">
+                <label for="servicio">Tipo de servicio</label>
+                <select id="servicio" name="servicio" required>
+                  <option value="" disabled selected>Selecciona un servicio</option>
+                  <option>Desinfección de hogares</option>
+                  <option>Limpieza de hogar</option>
+                  <option>Mantenimiento recurrente</option>
+                  <option>Limpiezas especiales</option>
+                  <option>Limpieza después de obra</option>
+                  <option>Limpiezas urgentes / venta / alquiler</option>
+                  <option>Otra (indicar en el mensaje)</option>
+                </select>
+              </div>
+              <div class="full"><label for="mensaje">Mensaje</label><textarea id="mensaje" name="mensaje" placeholder="Tipo de espacio, metros aprox., zona y disponibilidad."></textarea></div>
+              <div class="full"><button type="submit" class="btn btn-accent btn-wide">Enviar por WhatsApp</button></div>
+              <p class="note">Al pulsar “Enviar por WhatsApp” se abrirá una conversación con tus datos y mensaje.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-top">
+      <div>
+        <h4>Limpiezas Rosario</h4>
+        <p>Limpieza profesional con trato cercano desde 1998.</p>
+        <div class="mt-12">
+          <p><strong>Teléfono:</strong> <a href="tel:+34695798007">+34 695 798 007</a></p>
+          <p><strong>Correo:</strong> <a href="mailto:info@limpiezasrosario.com">info@limpiezasrosario.com</a></p>
+          <p><strong>Zona:</strong> Madrid y alrededores</p>
+        </div>
+      </div>
+      <div>
+        <h4>Servicios</h4>
+        <ul class="foot-list">
+          <li><a href="#servicios">Desinfección de hogares</a></li>
+          <li><a href="#servicios">Limpieza de hogar</a></li>
+          <li><a href="#servicios">Mantenimiento recurrente</a></li>
+          <li><a href="#servicios">Limpiezas especiales</a></li>
+          <li><a href="#servicios">Limpieza después de obra</a></li>
+          <li><a href="#servicios">Limpiezas urgentes / venta / alquiler</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto directo</h4>
+        <ul class="foot-list">
+          <li><a href="[wa.me](https://wa.me/34695798007?text=Hola%2C%20quiero%20pedir%20presupuesto%20para%20un%20servicio%20de%20limpieza)">Pedir presupuesto</a></li>
+          <li><a href="mailto:info@limpiezasrosario.com">Enviar email</a></li>
+          <li><a href="tel:+34695798007">Llamar ahora</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">© 2026 Limpiezas Rosario. Todos los derechos reservados.</div>
+  </footer>
+
+  <script>
+    const burger=document.getElementById('burger');const header=document.querySelector('header.nav');
+    if(burger){burger.addEventListener('click',()=>{const open=header.classList.toggle('nav-open');burger.setAttribute('aria-expanded',open?'true':'false');});}
+    document.querySelectorAll('.faq .item .q').forEach(b=>{b.addEventListener('click',()=>{const it=b.parentElement;const ex=it.classList.toggle('open');b.setAttribute('aria-expanded',ex?'true':'false');});});
+    function sendToWhatsApp(e){
+      e.preventDefault();
+      const nombre=document.getElementById('nombre').value.trim();
+      const tel=document.getElementById('telefono').value.trim();
+      const correo=document.getElementById('correo').value.trim();
+      const servicio=document.getElementById('servicio').value;
+      const mensaje=document.getElementById('mensaje').value.trim();
+      const partes=[];
+      if(nombre)partes.push(`Nombre: ${nombre}`);
+      if(tel)partes.push(`Teléfono: ${tel}`);
+      if(correo)partes.push(`Correo: ${correo}`);
+      if(servicio)partes.push(`Servicio: ${servicio}`);
+      if(mensaje)partes.push(`Mensaje: ${mensaje}`);
+      const texto=`Hola, quiero pedir presupuesto para un servicio de limpieza.%0A%0A${encodeURIComponent(partes.join('%0A'))}`;
+      window.open(`[wa.me](https://wa.me/34695798007?text=${texto})`,'_blank');return false;
+    }
+  </script>
+</body>
+</html>
