@@ -1,0 +1,925 @@
+```html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Limpieza en General Collado Villalba | Limpieza Profesional</title>
+
+  <meta name="description" content="Empresa de limpieza en Collado Villalba. Limpieza de casas, pisos, cristales, sofás, tapicerías, limpiezas de obra, garajes y mantenimiento. Pide presupuesto por WhatsApp." />
+
+  <style>
+    :root {
+      --dark: #07111f;
+      --navy: #0f2942;
+      --blue: #0f5f7a;
+      --aqua: #16c7b8;
+      --soft: #f3f8f8;
+      --cream: #f7f2ea;
+      --white: #ffffff;
+      --gray: #64748b;
+      --text: #172033;
+      --shadow: 0 24px 60px rgba(7, 17, 31, 0.16);
+      --radius: 30px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--cream);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      width: 100%;
+      display: block;
+    }
+
+    .container {
+      width: min(1180px, 90%);
+      margin: auto;
+    }
+
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 999;
+      background: rgba(7, 17, 31, 0.84);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .nav {
+      height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: white;
+    }
+
+    .logo {
+      font-size: 21px;
+      font-weight: 900;
+      letter-spacing: -0.5px;
+    }
+
+    .logo span {
+      color: var(--aqua);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      align-items: center;
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    .nav-links a {
+      opacity: 0.9;
+    }
+
+    .nav-links a:hover {
+      color: var(--aqua);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 15px 24px;
+      border-radius: 999px;
+      font-weight: 900;
+      transition: 0.25s ease;
+    }
+
+    .btn-primary {
+      background: var(--aqua);
+      color: #032522;
+      box-shadow: 0 16px 35px rgba(22, 199, 184, 0.35);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      background: #12b1a4;
+    }
+
+    .btn-secondary {
+      background: rgba(255,255,255,0.15);
+      color: white;
+      border: 1px solid rgba(255,255,255,0.35);
+      backdrop-filter: blur(10px);
+    }
+
+    .btn-secondary:hover {
+      transform: translateY(-3px);
+      background: rgba(255,255,255,0.25);
+    }
+
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding-top: 120px;
+      color: white;
+      background:
+        linear-gradient(90deg, rgba(7,17,31,0.94) 0%, rgba(7,17,31,0.75) 48%, rgba(7,17,31,0.18) 100%),
+        url("hero-ventanas.jpg") center/cover no-repeat;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      bottom: -1px;
+      left: 0;
+      width: 100%;
+      height: 130px;
+      background: linear-gradient(to top, var(--cream), transparent);
+    }
+
+    .hero-content {
+      max-width: 780px;
+      position: relative;
+      z-index: 2;
+      padding-bottom: 60px;
+    }
+
+    .badge {
+      display: inline-flex;
+      background: rgba(255,255,255,0.14);
+      border: 1px solid rgba(255,255,255,0.25);
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 800;
+      margin-bottom: 24px;
+      backdrop-filter: blur(10px);
+    }
+
+    .hero h1 {
+      font-size: clamp(42px, 7vw, 78px);
+      line-height: 0.98;
+      letter-spacing: -2.5px;
+      margin-bottom: 26px;
+    }
+
+    .hero h1 span {
+      color: var(--aqua);
+    }
+
+    .hero p {
+      font-size: 20px;
+      color: #e9f7f6;
+      max-width: 680px;
+      margin-bottom: 34px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 36px;
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .stat {
+      background: rgba(255,255,255,0.11);
+      border: 1px solid rgba(255,255,255,0.18);
+      backdrop-filter: blur(10px);
+      border-radius: 18px;
+      padding: 16px 20px;
+      min-width: 150px;
+    }
+
+    .stat strong {
+      display: block;
+      font-size: 28px;
+      color: var(--aqua);
+      line-height: 1;
+    }
+
+    .stat small {
+      color: #dbeafe;
+      font-weight: 700;
+    }
+
+    section {
+      padding: 90px 0;
+    }
+
+    .section-heading {
+      max-width: 780px;
+      margin-bottom: 48px;
+    }
+
+    .section-heading.center {
+      text-align: center;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .eyebrow {
+      color: var(--aqua);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 13px;
+      font-weight: 900;
+      margin-bottom: 12px;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(32px, 5vw, 54px);
+      line-height: 1.05;
+      letter-spacing: -1.6px;
+      color: var(--dark);
+      margin-bottom: 16px;
+    }
+
+    .section-heading p {
+      font-size: 18px;
+      color: var(--gray);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .service-card {
+      background: white;
+      padding: 30px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(15, 95, 122, 0.08);
+      position: relative;
+      overflow: hidden;
+      transition: 0.25s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-8px);
+    }
+
+    .service-card::before {
+      content: "";
+      position: absolute;
+      right: 0;
+      top: 0;
+      width: 120px;
+      height: 120px;
+      background: #e2fffb;
+      border-radius: 0 0 0 100%;
+    }
+
+    .icon {
+      width: 54px;
+      height: 54px;
+      background: var(--dark);
+      color: white;
+      display: grid;
+      place-items: center;
+      border-radius: 16px;
+      font-size: 25px;
+      margin-bottom: 20px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .service-card h3 {
+      font-size: 22px;
+      margin-bottom: 10px;
+      color: var(--dark);
+      position: relative;
+      z-index: 1;
+    }
+
+    .service-card p {
+      color: var(--gray);
+      position: relative;
+      z-index: 1;
+    }
+
+    .visual-section {
+      background: white;
+    }
+
+    .visual-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 26px;
+    }
+
+    .big-image,
+    .small-image {
+      border-radius: 32px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      position: relative;
+    }
+
+    .big-image {
+      min-height: 540px;
+    }
+
+    .small-stack {
+      display: grid;
+      grid-template-rows: 1fr 1fr;
+      gap: 26px;
+    }
+
+    .big-image img,
+    .small-image img {
+      height: 100%;
+      object-fit: cover;
+      transition: 0.4s ease;
+    }
+
+    .big-image:hover img,
+    .small-image:hover img {
+      transform: scale(1.04);
+    }
+
+    .image-label {
+      position: absolute;
+      left: 22px;
+      bottom: 22px;
+      background: rgba(7,17,31,0.84);
+      color: white;
+      padding: 12px 16px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 900;
+      backdrop-filter: blur(10px);
+    }
+
+    .trust {
+      background: var(--dark);
+      color: white;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .trust::before {
+      content: "";
+      position: absolute;
+      width: 440px;
+      height: 440px;
+      border-radius: 50%;
+      background: rgba(22,199,184,0.14);
+      top: -150px;
+      right: -120px;
+    }
+
+    .trust-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 42px;
+      align-items: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    .trust .section-heading h2 {
+      color: white;
+    }
+
+    .trust .section-heading p {
+      color: #cbd5e1;
+    }
+
+    .trust-list {
+      display: grid;
+      gap: 16px;
+    }
+
+    .trust-item {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.13);
+      padding: 22px;
+      border-radius: 22px;
+      backdrop-filter: blur(10px);
+    }
+
+    .trust-item strong {
+      display: block;
+      color: var(--aqua);
+      margin-bottom: 6px;
+      font-size: 18px;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .gallery-item {
+      height: 285px;
+      border-radius: 26px;
+      overflow: hidden;
+      box-shadow: 0 16px 35px rgba(7,17,31,0.12);
+      position: relative;
+    }
+
+    .gallery-item:nth-child(1),
+    .gallery-item:nth-child(4) {
+      grid-column: span 2;
+    }
+
+    .gallery-item img {
+      height: 100%;
+      object-fit: cover;
+      transition: 0.35s ease;
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.06);
+    }
+
+    .reviews {
+      background: white;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .review-card {
+      background: #fbfdff;
+      border: 1px solid #e5edf2;
+      border-radius: 24px;
+      padding: 26px;
+      box-shadow: 0 14px 35px rgba(7,17,31,0.08);
+    }
+
+    .stars {
+      color: #f7b500;
+      font-size: 19px;
+      margin-bottom: 12px;
+    }
+
+    .review-card p {
+      color: #475569;
+      margin-bottom: 18px;
+      font-size: 15.5px;
+    }
+
+    .review-card strong {
+      display: block;
+      color: var(--dark);
+      margin-bottom: 2px;
+    }
+
+    .review-card small {
+      color: var(--gray);
+    }
+
+    .cta {
+      background:
+        linear-gradient(90deg, rgba(7,17,31,0.92), rgba(15,95,122,0.72)),
+        url("limpieza-obra.png") center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 110px 0;
+    }
+
+    .cta h2 {
+      font-size: clamp(36px, 5vw, 60px);
+      line-height: 1.05;
+      letter-spacing: -1.5px;
+      margin-bottom: 18px;
+    }
+
+    .cta p {
+      max-width: 720px;
+      margin: 0 auto 32px;
+      color: #e8f3f2;
+      font-size: 19px;
+    }
+
+    .contact-box {
+      margin-top: 28px;
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      color: #e8f3f2;
+      font-weight: 700;
+    }
+
+    footer {
+      background: #050b14;
+      color: white;
+      padding: 38px 0;
+      text-align: center;
+    }
+
+    footer p {
+      color: #94a3b8;
+      margin-top: 8px;
+    }
+
+    .whatsapp-fixed {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 999;
+      background: #22c55e;
+      color: #052e16;
+      padding: 15px 20px;
+      border-radius: 999px;
+      font-weight: 900;
+      box-shadow: 0 16px 35px rgba(0,0,0,0.22);
+      transition: 0.25s ease;
+    }
+
+    .whatsapp-fixed:hover {
+      transform: translateY(-4px);
+    }
+
+    @media (max-width: 980px) {
+      .nav-links {
+        display: none;
+      }
+
+      .services-grid,
+      .reviews-grid,
+      .trust-grid,
+      .visual-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .big-image {
+        min-height: 380px;
+      }
+
+      .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .gallery-item,
+      .gallery-item:nth-child(1),
+      .gallery-item:nth-child(4) {
+        grid-column: span 1;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .hero {
+        padding-top: 110px;
+        min-height: 92vh;
+      }
+
+      .hero p {
+        font-size: 17px;
+      }
+
+      .hero-stats {
+        display: grid;
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 70px 0;
+      }
+
+      .gallery-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .gallery-item {
+        height: 240px;
+      }
+
+      .whatsapp-fixed {
+        left: 18px;
+        right: 18px;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="container nav">
+      <div class="logo">Limpieza en General <span>Collado Villalba</span></div>
+
+      <div class="nav-links">
+        <a href="#servicios">Servicios</a>
+        <a href="#trabajos">Trabajos</a>
+        <a href="#reseñas">Reseñas</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="container hero-content">
+        <div class="badge">Empresa de limpieza en Collado Villalba y alrededores</div>
+
+        <h1>Limpieza profesional para casas, cristales y negocios</h1>
+
+        <p>
+          Limpiezas generales, fin de obra, cristales, sofás, tapicerías, garajes,
+          locales y mantenimiento. Servicio serio, rápido y detallista para dejar
+          cada espacio impecable.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://wa.me/34686915103?text=Hola,%20quiero%20pedir%20presupuesto%20para%20una%20limpieza" target="_blank">
+            Pedir presupuesto por WhatsApp
+          </a>
+
+          <a class="btn btn-secondary" href="mailto:prorim.sl2010@gmail.com?subject=Solicitud%20de%20presupuesto%20de%20limpieza">
+            Enviar email
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat">
+            <strong>5/5</strong>
+            <small>Valoración en Google</small>
+          </div>
+
+          <div class="stat">
+            <strong>+10</strong>
+            <small>Años de experiencia</small>
+          </div>
+
+          <div class="stat">
+            <strong>100%</strong>
+            <small>Trabajo al detalle</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicios">
+      <div class="container">
+        <div class="section-heading center">
+          <div class="eyebrow">Servicios profesionales</div>
+          <h2>Limpieza completa para viviendas, locales y comunidades</h2>
+          <p>
+            Un servicio pensado para clientes que buscan seriedad, confianza y resultados visibles desde el primer día.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="icon">🏠</div>
+            <h3>Limpieza general</h3>
+            <p>Limpieza completa de casas, pisos, chalets y viviendas antes de entrar a vivir o para mantenimiento habitual.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="icon">🧱</div>
+            <h3>Limpieza de obra</h3>
+            <p>Eliminamos polvo, cemento, pintura, silicona y restos de reforma en viviendas, cocinas, baños y ventanas.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="icon">🪟</div>
+            <h3>Cristales y ventanas</h3>
+            <p>Limpieza profesional de cristales, ventanas, raíles, persianas, escaparates y zonas difíciles.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="icon">🛋️</div>
+            <h3>Sofás y tapicerías</h3>
+            <p>Limpieza profunda de sofás, tapicerías, alfombras y tejidos para recuperar una imagen limpia y cuidada.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="icon">🚗</div>
+            <h3>Garajes y espacios grandes</h3>
+            <p>Limpieza de garajes, porches, zonas comunes, locales y superficies que necesitan un trabajo más técnico.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="icon">✨</div>
+            <h3>Mantenimiento recurrente</h3>
+            <p>Servicios periódicos para mantener viviendas, locales y espacios profesionales siempre limpios y presentables.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="trabajos" class="visual-section">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">Resultados que se ven</div>
+          <h2>Espacios limpios, cuidados y preparados para usar</h2>
+          <p>
+            Una buena limpieza se nota en los detalles: cristales, suelos, cocina, tapicerías, rincones y sensación general del espacio.
+          </p>
+        </div>
+
+        <div class="visual-grid">
+          <div class="big-image">
+            <img src="urgente-venta-alquiler.jpg" alt="Limpieza de vivienda para venta o alquiler">
+            <div class="image-label">Limpieza para vivienda, venta o alquiler</div>
+          </div>
+
+          <div class="small-stack">
+            <div class="small-image">
+              <img src="limpieza-obra.png" alt="Limpieza de obra">
+              <div class="image-label">Limpieza de fin de obra</div>
+            </div>
+
+            <div class="small-image">
+              <img src="limpiezas-especiales.jpg" alt="Limpiezas especiales">
+              <div class="image-label">Limpiezas especiales</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust">
+      <div class="container trust-grid">
+        <div class="section-heading">
+          <div class="eyebrow">Confianza y profesionalidad</div>
+          <h2>Una empresa seria para clientes que buscan resultados</h2>
+          <p>
+            Trabajamos con puntualidad, cuidado y atención al detalle. Por eso muchos clientes nos recomiendan y vuelven a contar con nosotros.
+          </p>
+        </div>
+
+        <div class="trust-list">
+          <div class="trust-item">
+            <strong>Puntualidad y compromiso</strong>
+            Cumplimos con lo acordado y mantenemos una comunicación clara desde el primer contacto.
+          </div>
+
+          <div class="trust-item">
+            <strong>Limpieza profunda y detallista</strong>
+            Nos enfocamos en los rincones, cristales, raíles, tapicerías y zonas complicadas.
+          </div>
+
+          <div class="trust-item">
+            <strong>Trato cercano y profesional</strong>
+            Atención amable, presupuesto claro y contacto directo por teléfono, email o WhatsApp.
+          </div>
+
+          <div class="trust-item">
+            <strong>Resultados visibles</strong>
+            Nuestro objetivo es que el espacio quede limpio, cuidado y listo para disfrutar o trabajar.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery">
+      <div class="container">
+        <div class="section-heading center">
+          <div class="eyebrow">Galería</div>
+          <h2>Una limpieza profesional cambia la imagen de cualquier espacio</h2>
+          <p>
+            Viviendas, cristales, obra, mantenimiento y limpiezas especiales con acabado profesional.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-item">
+            <img src="hero-ventanas.jpg" alt="Limpieza de cristales y ventanas">
+          </div>
+
+          <div class="gallery-item">
+            <img src="desinfeccion-hogar.jpg" alt="Desinfección y limpieza de hogar">
+          </div>
+
+          <div class="gallery-item">
+            <img src="mantenimiento-recurrente.jpg" alt="Mantenimiento recurrente">
+          </div>
+
+          <div class="gallery-item">
+            <img src="urgente-venta-alquiler.jpg" alt="Limpieza urgente para venta o alquiler">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="reseñas" class="reviews">
+      <div class="container">
+        <div class="section-heading center">
+          <div class="eyebrow">Reseñas de Google</div>
+          <h2>Clientes que ya han confiado en nosotros</h2>
+          <p>
+            Las opiniones destacan profesionalidad, seriedad, rapidez, limpieza al detalle y buen trato.
+          </p>
+        </div>
+
+        <div class="reviews-grid">
+          <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>“Grandes profesionales. Les contactamos para una limpieza de fin de obra y limpieza en general de algunas zonas que estaban muy sucias de años y ha sido espectacular. No se ha dejado ni un rincón.”</p>
+            <strong>Carina Cuerdo Brüggemann</strong>
+            <small>Reseña de Google · 5/5</small>
+          </div>
+
+          <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>“Espectacular. Les llamamos para una limpieza de obra de ventanas que estaban llenas de cemento y otros productos. El resultado ha sido increíble. Formales y muy profesionales.”</p>
+            <strong>Luis Sánchez Bonilla</strong>
+            <small>Reseña de Google · 5/5</small>
+          </div>
+
+          <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>“Simplemente espectacular, un trato súper agradable, muy serviciales y detallistas. La autocaravana ha quedado mejor que nueva.”</p>
+            <strong>Mer Cruz</strong>
+            <small>Reseña de Google · 5/5</small>
+          </div>
+
+          <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>“Nos han hecho una limpieza general. Todo fenomenal. Después nos harán el mantenimiento de la casa. Lo recomendamos.”</p>
+            <strong>Sergio Herranz Fernández</strong>
+            <small>Reseña de Google · 5/5</small>
+          </div>
+
+          <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>“Contratamos a Hristo para la limpieza después de obra y nos quedamos muy contentos con el resultado. Rápidos, eficaces, cuidadosos y encantadores.”</p>
+            <strong>PEPA BLEIN IBÁÑEZ</strong>
+            <small>Reseña de Google · 5/5</small>
+          </div>
+
+          <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>“Son serios, muy formales y trabajan muy bien. Los cristales de mi casa están impecables. También limpian sofás, alfombras, etc. Sin duda, un acierto.”</p>
+            <strong>CRISTINA BURGUILLO</strong>
+            <small>Reseña de Google · 5/5</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="cta">
+      <div class="container">
+        <h2>¿Necesitas una limpieza profesional?</h2>
+        <p>
+          Cuéntanos qué necesitas y te preparamos un presupuesto adaptado.
+          Atendemos limpiezas generales, obra, cristales, sofás, tapicerías,
+          garajes, locales y mantenimiento en Collado Villalba y alrededores.
+        </p>
+
+        <a class="btn btn-primary" href="https://wa.me/34686915103?text=Hola,%20quiero%20pedir%20presupuesto%20para%20una%20limpieza" target="_blank">
+          Pedir presupuesto ahora
+        </a>
+
+        <div class="contact-box">
+          <span>Tel: 686 91 51 03</span>
+          <span>Email: prorim.sl2010@gmail.com</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <strong>Limpieza en General Collado Villalba</strong>
+      <p>Empresa de limpieza profesional en Collado Villalba, Madrid.</p>
+      <p>Tel: 686 91 51 03 · prorim.sl2010@gmail.com</p>
+    </div>
+  </footer>
+
+  <a class="whatsapp-fixed" href="https://wa.me/34686915103?text=Hola,%20quiero%20pedir%20presupuesto%20para%20una%20limpieza" target="_blank">
+    WhatsApp
+  </a>
+
+</body>
+</html>
+```
